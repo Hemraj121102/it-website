@@ -1,0 +1,546 @@
+@import url("https://fonts.googleapis.com/css2?family=ABeeZee&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+
+* {
+  margin: 0;
+  box-sizing: border-box;
+}
+html {
+  font-size: 10px;
+}
+body {
+  font-family: "Poppins", sans-serif;
+}
+
+
+.img-resp {
+  width: 100%;
+  height: auto;
+}
+img {
+  display: inline-block;
+}
+.slide {
+  z-index: 1;
+  height: 100vh;
+  width: 30vw;
+  background-color: #4400ff;
+  position: fixed;
+  top: 0;
+  left: -100%;
+  color: #fff;
+  transition: all 1s ease;
+}
+
+.slide ul {
+  list-style: none;
+  padding: 10px 15px;
+  text-transform: capitalize;
+  
+}
+.slide li {
+  margin: 10px 20px;
+  font-size: 14px;
+
+}
+.slideon{
+  left: 0px;
+}
+
+
+
+section {
+  margin: 100px 0;
+}
+section .row {
+  margin: 40px 0 100px;
+}
+
+.container {
+  max-width: 1260px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+.para {
+  font-size: 14px;
+}
+
+a {
+  text-decoration: none;
+  color: #fff;
+  display: inline-block;
+  cursor: pointer;
+}
+.flex {
+  display: flex;
+}
+.align-right {
+  justify-content: end;
+}
+.align-center {
+  align-items: center;
+}
+.text-center {
+  text-align: center;
+}
+.row {
+  display: grid;
+  gap: 2rem;
+  grid-template-columns: repeat(12, 1fr);
+}
+
+/* header start */
+
+header {
+  padding: 50px 20px;
+  background-color: #132577;
+  color: #fff;
+}
+
+nav ul {
+  list-style: none;
+  padding: 0;
+}
+nav li {
+  margin: 0 20px;
+  font-size: 14px;
+}
+.menu-btn{
+  display: none;
+  text-align: right;
+  font-size: 22px;
+}
+
+.banner {
+  margin: 76px 0;
+}
+.banner img {
+  float: right;
+}
+.lead {
+  font-size: 28px;
+  line-height: 150%;
+}
+.plite {
+  font-size: 16px;
+  line-height: 170%;
+  margin: 30px 0 40px;
+}
+
+.banner a {
+  font-size: 16px;
+  color: #000;
+  background-color: #fff;
+  width: 185px;
+  line-height: 50px;
+  border-radius: 5px;
+}
+
+/* header end */
+
+/* main start  */
+
+/* services start  */
+main h2 {
+  font-size: 20px;
+  color: #132577;
+  font-weight: 500;
+}
+main h2 + p {
+  font-size: 28px;
+  font-weight: bold;
+}
+
+main .box {
+  padding: 20px 20px;
+  min-height: 200px;
+  flex-direction: column;
+  justify-content: space-between;
+  border-radius: 5px;
+  box-shadow: 0 0 13px #000;
+  border-top: 15px solid #ffffff;
+}
+main .box h3 {
+  font-size: 20px;
+  color: #000;
+  font-weight: 500;
+}
+
+main .box a {
+  color: #000;
+  text-decoration: underline;
+  font-size: 14px;
+}
+
+main .s1 {
+  border-top: 15px solid #132577;
+}
+main .s2 {
+  border-top: 15px solid #132577;
+  background-color: #132577;
+  color: #fff;
+}
+main .s2 h3 {
+  color: #fff;
+}
+main .s2 a {
+  color: #fff;
+}
+/*  service end  */
+
+/* start company info */
+.company-info {
+  margin: 100px 0;
+}
+.company-info .p1 {
+  font-size: 24px;
+  font-weight: 500;
+}
+.company-info .p2 {
+  font-size: 14px;
+  font-weight: 400;
+}
+/* company info end  */
+
+/* about us start  */
+.aboutus .para {
+  line-height: 25px;
+  margin: 20px 0 30px;
+}
+.aboutus ul {
+  padding: 0 18px;
+}
+
+.work h3 {
+  font-size: 24px;
+  font-weight: 500;
+  color: #132577;
+  writing-mode: sideways-lr;
+  border-radius: 5px;
+  box-shadow: 0 0 18px 0 #000;
+  line-height: 85px;
+  height: 300px;
+}
+
+.about-work {
+  flex-direction: column;
+  justify-content: center;
+  text-align: start;
+  padding-left: 20px;
+}
+.about-work .p1 {
+  font-size: 24px;
+}
+.about-work .p2 {
+  font-size: 14px;
+  margin: 10px 0 20px;
+}
+.about-work a {
+  width: 184px;
+  line-height: 51px;
+  background-color: #132577;
+  text-align: center;
+  font-size: 14px;
+  border-radius: 5px;
+}
+/* testimonials start  */
+
+.testimonials .card {
+  height: 400px;
+  max-width: 400px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-shadow: 0 0 18px 0 #000;
+  border-radius: 5px;
+  padding: 60px 64px;
+  position: relative;
+}
+.testimonials .card p {
+  margin: 20px 0;
+}
+.testimonials .card span {
+  font-size: 20px;
+  color: #ffc107;
+  margin-top: 20px;
+}
+.testimonials .card .img {
+  position: absolute;
+  bottom: -50px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+/* testimonials end  */
+/* project start  */
+.project-text {
+  margin: 0 75px;
+}
+.project-text .p2 {
+  margin: 30px 0;
+}
+.projects a {
+  width: 184px;
+  line-height: 51px;
+  background-color: #132577;
+  text-align: center;
+  font-size: 14px;
+  border-radius: 5px;
+  margin-top: 75px;
+}
+/*  ----------------projects end  --------- */
+/* team start  */
+.team-card {
+  max-width: 90%;
+  margin: 0 auto;
+  padding: 5px;
+  border: 2px solid transparent;
+  box-shadow: 0 4px 4px 0 #000;
+}
+.team-card:hover {
+  border: 2px solid #132577;
+}
+
+.name {
+  margin: 20px 0 40px;
+}
+.name h3 {
+  font-size: 24px;
+  font-weight: 600;
+}
+.name p {
+  font-size: 16px;
+}
+.icon-box {
+  margin-bottom: 65px;
+}
+.icon-box img {
+  display: inline-block;
+  margin: 0 25px;
+}
+
+/* footer start  */
+footer {
+  background-color: #132577;
+  color: #fff;
+  min-height: 423px;
+  padding-top: 60px;
+  font-size: 16px;
+  font-family: inherit;
+}
+footer .p1 {
+  font-size: 18px;
+  font-weight: 600;
+  color: #92989f;
+  margin-bottom: 30px;
+}
+footer .p2 {
+  font-size: 14px;
+  margin-top: 70px;
+}
+footer ul {
+  list-style-type: none;
+  padding: 0;
+}
+footer .last-footer {
+  margin-top: 70px;
+  justify-content: space-between;
+  font-size: 12px;
+  color: #92989f;
+}
+
+.col-1 {
+  grid-column: span 1;
+}
+.col-2 {
+  grid-column: span 2;
+}
+.col-3 {
+  grid-column: span 3;
+}
+.col-4 {
+  grid-column: span 4;
+}
+.col-5 {
+  grid-column: span 5;
+}
+.col-6 {
+  grid-column: span 6;
+}
+.col-7 {
+  grid-column: span 7;
+}
+.col-8 {
+  grid-column: span 8;
+}
+.col-9 {
+  grid-column: span 9;
+}
+.col-10 {
+  grid-column: span 10;
+}
+.col-11 {
+  grid-column: span 11;
+}
+.col-12 {
+  grid-column: span 12;
+}
+
+@media screen and (max-width: 1280px) {
+  header nav {
+    display: none;
+  }
+  .menu-btn{
+    display: block;
+  }
+  .icon-box img {
+    margin: 0 15px;
+  }
+}
+@media screen and (max-width: 980px) {
+  .col-t-1 {
+    grid-column: span 1;
+  }
+  .col-t-2 {
+    grid-column: span 2;
+  }
+  .col-t-3 {
+    grid-column: span 3;
+  }
+  .col-t-4 {
+    grid-column: span 4;
+  }
+  .col-t-5 {
+    grid-column: span 5;
+  }
+  .col-t-6 {
+    grid-column: span 6;
+  }
+  .col-t-7 {
+    grid-column: span 7;
+  }
+  .col-t-8 {
+    grid-column: span 8;
+  }
+  .col-t-9 {
+    grid-column: span 9;
+  }
+  .col-t-10 {
+    grid-column: span 10;
+  }
+  .col-t-11 {
+    grid-column: span 11;
+  }
+  .col-t-12 {
+    grid-column: span 12;
+  }
+  .banner img {
+    float: none;
+    text-align: center;
+  }
+  .order-1 {
+    order: -1;
+  }
+
+  .work h3 {
+    width: 300px;
+    height: auto;
+
+    writing-mode: inherit;
+  }
+  .card {
+    margin: 25px auto;
+  }
+}
+
+@media screen and (max-width: 767px) {
+  .col-m-1 {
+    grid-column: span 1;
+  }
+  .col-m-2 {
+    grid-column: span 2;
+  }
+  .col-m-3 {
+    grid-column: span 3;
+  }
+  .col-m-4 {
+    grid-column: span 4;
+  }
+  .col-m-5 {
+    grid-column: span 5;
+  }
+  .col-m-6 {
+    grid-column: span 6;
+  }
+  .col-m-7 {
+    grid-column: span 7;
+  }
+  .col-m-8 {
+    grid-column: span 8;
+  }
+  .col-m-9 {
+    grid-column: span 9;
+  }
+  .col-m-10 {
+    grid-column: span 10;
+  }
+  .col-m-11 {
+    grid-column: span 11;
+  }
+  .col-m-12 {
+    grid-column: span 12;
+  }
+  .row {
+    justify-content: center;
+    align-items: center;
+  }
+  .card {
+    margin: 50px auto;
+  }
+
+  /*   
+   font-size: 24px;
+  font-weight: 500;
+  color: #132577;
+  border-radius: 5px;
+  box-shadow: 0 0 18px 0 #000;
+  line-height: 85px;
+  height: 300px; */
+}
+
+@media screen and (max-width: 480px) {
+  .col-p-1 {
+    grid-column: span 1;
+  }
+  .col-p-2 {
+    grid-column: span 2;
+  }
+  .col-p-3 {
+    grid-column: span 3;
+  }
+  .col-p-4 {
+    grid-column: span 4;
+  }
+  .col-p-5 {
+    grid-column: span 5;
+  }
+  .col-p-6 {
+    grid-column: span 6;
+  }
+  .col-p-7 {
+    grid-column: span 7;
+  }
+  .col-p-8 {
+    grid-column: span 8;
+  }
+  .col-p-9 {
+    grid-column: span 9;
+  }
+  .col-p-10 {
+    grid-column: span 10;
+  }
+  .col-p-11 {
+    grid-column: span 11;
+  }
+  .col-p-12 {
+    grid-column: span 12;
+  }
+}
